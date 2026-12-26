@@ -1,0 +1,19 @@
+html {
+    box-sizing: border-box;
+}
+.container, .row-container {
+    display: flex;
+}
+.container {
+    flex-direction: column;
+}
+.square {
+    /* flex: 1; */
+    border: 2px solid black;
+    margin: 2px;
+    height: 12px;
+    width: 12px;
+}
+.fill {
+    background-color: yellow;
+}
