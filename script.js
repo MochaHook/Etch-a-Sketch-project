@@ -1,20 +1,26 @@
-const container = document.querySelector(".container");
-let resetButton = document.createElement("button");
-resetButton.textContent = "Reset Etch-a-Sketch";
-//add reset button logic
-resetButton.addEventListener("click", () => {
-    let squareList = document.querySelectorAll(".square");
-    // console.log(squareList);
-})
-container.before(resetButton);
 
-drawGrid();
 //add a button that prompts for a new number and resets the page
-//  get all the square elements
-//  queryselectorall ???? 
-//  get length then loop length-1???
+//total squares equals input number squared
+//for i = input number while i is greater than 0
+//remove square
+//remove each rowContainer for input number is greater than 0
+drawGrid();
 
 function drawGrid() {
+    const container = document.querySelector(".container");
+    let resetButton = document.createElement("button");
+    resetButton.textContent = "Reset Etch-a-Sketch";
+    //add reset button logic
+    resetButton.addEventListener("click", () => {
+        let totalSquares = inputNumber ** 2;
+        for (i = totalSquares; i > 0; i--){
+            let square = document.querySelector(".square");
+            square.remove();
+        }
+    })
+    container.before(resetButton);
+
+
     let inputNumber = +prompt("Input a number from 1 to 100");
     while (inputNumber > 100 || inputNumber < 1) {
         inputNumber = +prompt("Invalid, input a number from 1 to 100");
