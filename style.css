@@ -5,20 +5,19 @@ html {
     display: flex;
 }
 .container {
-    width: 600px;
-    height: 600px;
+    width: 604px;
+    height: 604px;
+    border: 4px solid black;
     flex-direction: column;
 }
 .row-container {
     flex: 1;
 }
 .square {
-    flex: 1 1 12px;
-    border: 1px solid black;
+    flex: 1;
+    /* border: 1px solid black; */
     margin: 0px;
-    /* height: 12px; */
-    /* width: 12px; */
 }
 .fill {
-    background-color: yellow;
+    background-color: purple;
 }
