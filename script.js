@@ -15,14 +15,13 @@ for (n = 0; n < inputNumber; n++) {
         square.addEventListener("mouseenter", () => {
             square.classList.toggle("fill");
         })        
-        square.textContent = i;
         rowContainer.appendChild(square);
     }
     container.appendChild(rowContainer);
 }
 
 
-//create 16 by 16 grid of divs
-//____________________________
-//for 0 to input num, create a row container
-//for each row container, 0 to input num, draw a new row
+//to do
+//make total space taken up by squares equal, no matter how many squares exist on screen
+//maybe flex basis will be needed?
+//add a button that prompts for a new number and resets the page
