@@ -20,28 +20,36 @@ function drawGrid(inputNumber) {
             square.classList.add("square");
             square.addEventListener("mouseenter", () => {
                 square.classList.toggle("fill");
+                //change to toggle to add to make permanent
+                //add a random function
             })        
             rowContainer.appendChild(square);
         }
         container.appendChild(rowContainer);
     }
     function createResetButton() {
+        //get input number again somehow
         let resetButton = document.createElement("button");
         resetButton.textContent = "Reset Etch-a-Sketch";
-        //
         resetButton.addEventListener("click", () => {
-        let totalSquares = inputNumber ** 2;
-        for (i = totalSquares; i > 0; i--){
-            let square = document.querySelector(".square");
-            square.remove();
-        }
-        for (i = inputNumber; i > 0; i--) {
-            let row = document.querySelector(".row-container");
-            row.remove();
-        }
+            let totalSquares = inputNumber ** 2;
+            for (i = totalSquares; i > 0; i--){
+                let square = document.querySelector(".square");
+                //on third button press, this returns null
+                square.remove();
+                console.log(square.remove());
+            }
+            for (i = inputNumber; i > 0; i--) {
+                let row = document.querySelector(".row-container");
+                row.remove();
+            }
+            inputNumber = getSquareSize();
+            drawGrid(inputNumber);
         })
-        //
-        container.before(resetButton);
+        if (document.querySelector("button") === null) {
+            container.before(resetButton);
+            // console.log(document.querySelector("button"));
+        }
     }
     
     createResetButton();
