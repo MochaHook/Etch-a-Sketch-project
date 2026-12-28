@@ -18,6 +18,17 @@ html {
     /* border: 1px solid black; */
     margin: 0px;
 }
+
 .fill {
     background-color: purple;
 }
+
+.random-fill {
+    background-color: rgb(random(0, 255) random(0, 255) random(0, 255));
+    /* background-color: rgb(255 0 0); */
+
+}
+/* probably dont need this class */
+/* .shade {
+    color: black;
+} */
